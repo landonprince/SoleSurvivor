@@ -1,39 +1,44 @@
 # Sole Survivor
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/d03bbac1-182d-4bbc-8e3e-e57baf2da70c" />
 
-### Overarching Epics
-# 1. Player Movement
+# Overarching Epics
+## 1. Player Movement
 - Add in VR Interactions and Walking
 - Add in Sprinting Mechanics
 - Adjust Physics to Support Low Gravity Jumps
 
-# 2. Scene Development
+## 2. Scene Development
 - Playable Map of Mars
 - Proper Constraints to Prevent Escaping the Map
 - Adjust Physics to Alter Gravity Strength
 - Limit Mesh Colliders to Improve Performance
 
-# 3. Martian Enemies
+## 3. Martian Enemies
 - Animated Martian Enemy Model
 - AI Implemented to Chase Nearest Player
 - Attacks Animated and Deal Damage to Player
 - Enemy Health Affected by Ray Gun
 
-# 4. Ray Gun
+## 4. Ray Gun
 - Properly Sized and Interactable Ray Gun Model
 - SFX and Shooting Mechanics Implemented
 - Projectiles Deal Damage to Enemies
 - Shooting Controls Mapped to Controller
 
-# 5. Defensive Tasks
+## 5. Defensive Tasks
 - Multiple Tasks Created and Placed Around Map
 - Random Task Generation
 - Tasks Effect Enemy Spawn Rate
 
-# 6. Networking
+## 6. Networking
 - Join Page Created
 - Players Can Join a Server
 
+# Sprint 1
+
+## Progress By Epic
+
+## Course Corrections & Reflection
   
 ## Team Roles
 
