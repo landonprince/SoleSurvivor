@@ -40,6 +40,33 @@
 
 ## Course Corrections & Reflection
   
+
+
+
+# 📒 Project Notes and Findings (Updated As Discovered)
+
+## 🎯 Colliders
+- Adding a **Mesh Collider** to a prefab won’t directly work if the prefab has sub-components.  
+- Either use a **Box Collider** or add a mesh collider to each sub-component individually.
+
+## 🏗️ Building
+- When building with multiple scenes:  
+  - Go to **File → Build Settings → Scenes**.  
+  - Move the scene you want to load **to the top of the list**.
+
+## 🎮 Grabbable Items
+1. On Mesh:  
+   - Turn **off** `isTrigger` (prevents falling through floor)  
+   - Turn **on** Gravity  
+   - Turn **off** Kinematics  
+   - Change **Collision Detection** from *Discrete* → *Continuous*  
+
+2. To prevent objects from “pushing back” and sending the player flying:  
+   - Create **3 layers**: Player, Scene, Grabbable  
+   - Go to **Project Settings → Physics → Collision Matrix**  
+   - Uncheck the interaction between **Grabbables ↔ Player**
+
+  
 ## Team Roles
 
 ---
@@ -75,12 +102,3 @@
 - **Audio/Visual Designer**
 - **In-Game UI Design**
 - **Playtester**
-
-
-
-Project Notes and Findings:
-Colliders: Adding a mesh collider to a prefab won't directly work if the prefab has sub components. Either use a box or add mesh to each sub component
-Building: When building with multiple scenes, go to File->Build Profile->Scenes. Here you can move the scene you want to load into to the top of the list
-Grabbable Items: 
-  1. On Mesh Turn Off isTrigger (prevents falling through floor), Turn on Gravity, Turn of Kinematics, Change Collision Detection From Discrete To Continuous
-  2. To prevent objects from "pushing back" and sending the player flying, we have created 3 layers. A player, scene, and grabbable object collision layer. Under Project Settings -> Physics -> Collision Matrix, uncheck the interaction between grabbables and player
