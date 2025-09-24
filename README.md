@@ -46,22 +46,22 @@ This sprint was designed to get a few basic requirements underway so that we cou
 
 ## Progress By Epic
 ## 1. Player Movement
-✚ XR Camera Rig Added
-✚ XR Interactions Rig Added
-✚ Player Movement in VR via Controller
+- ✚ XR Camera Rig Added
+- ✚ XR Interactions Rig Added
+- ✚ Player Movement in VR via Controller
 
 ## 2. Scene Development
-✚ Initial Map Created
-✚ SFX In Testing
+- ✚ Initial Map Created
+- ✚ SFX In Testing
 
 ## 3. Martian Enemies
-✚ Alien Prefab Added to Project
-✚ Walking Animation Added
-✚ Basic Tracking AI Added
+- ✚ Alien Prefab Added to Project
+- ✚ Walking Animation Added
+- ✚ Basic Tracking AI Added
 
 ## 4. Ray Gun
-✚ Ray Gun Prefab Added
-✚ Prefab Made Interactable
+- ✚ Ray Gun Prefab Added
+- ✚ Prefab Made Interactable
 
 ## 5. Defensive Tasks
 ...
