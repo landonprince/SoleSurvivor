@@ -45,29 +45,35 @@
 ---
 
 ### Maddox Barron  
-- **Agile Board Director**  
-- **Backend Game Logic**  
+- **CS Major**
+- **Agile Board Director**
+- **XR Movement & Interactions**  
+- **Physics Development**
 - **Playtester**
 
 ---
 
-### Landon Prince  
+### Landon Prince 
+- **CS Major**
 - **GitHub Manager**  
-- **Backend Game Logic**  
+- **Model Animation**
+- **Playable Environment Development**
 - **Playtester**
 
 ---
 
 ### Nick Bui  
-- **Networking Lead**  
+- **CS Major**
+- **Networking Lead**
 - **Backend Game Logic**  
 - **Playtester**
 
 ---
 
-### Matthew McCullough  
-- **Audio/Visual Designer**  
-- **Backend Game Logic**  
+### Matthew McCullough 
+- **CS Major**
+- **Audio/Visual Designer**
+- **In-Game UI Design**
 - **Playtester**
 
 
