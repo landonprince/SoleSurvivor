@@ -34,7 +34,7 @@
 - Join Page Created
 - Players Can Join a Server
 
-# Sprint 1
+# Sprint 2
 
 ## What Was Added?
 
@@ -91,7 +91,7 @@ This sprint was designed to get a few basic requirements underway so that we cou
 ...
 
 ## Progress Video
-
+https://www.loom.com/share/34699570500e498397ed2b023c2b2cdc?sid=a3b1d842-2174-484f-86b7-410f54adb888
 
 
 
