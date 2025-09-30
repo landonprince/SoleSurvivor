@@ -38,6 +38,27 @@
 
 ## What Was Added?
 
+## Progress By Epic
+## 1. Player Movement
+
+## 2. Scene Development
+
+## 3. Martian Enemies
+
+## 4. Ray Gun
+
+## 5. Defensive Tasks
+...
+
+## 6. Networking
+...
+
+## Progress Video
+
+# Sprint 1
+
+## What Was Added?
+
 This sprint was designed to get a few basic requirements underway so that we could begin refining, testing, and developing as soon as possible. 
 1. **Movement**: An intitial player object was created that includes the `PlayerController`, and `FirstPersonController` scripts. This allows us to move the player in Unity via arrows/WASD for testing, and additionally move in VR either physically or through the use of the left thumbstick. Additionally, the Camera Rig and Interactions building blocks were added to set up the first-person camera perspective and object grabbing. One issue we ran into was that when you first add the Camera Rig and then add the Interactions building block, both components include prefabs for the controllers. This led to very glitchy movement, so to fix this we removed the controller prefabs from the Camera Rig and rely solely on those in the Interactions block.
 2. **Interactions**: As mentioned above, we added the interactions rig which allows us to use our controllers to pick up grabbable objects and throw them around with physics enabled. One issue we ran into was that a grabable object, when touched to the player, would enact a force upon the player and throw them backwards. To fix, we implemented three seperate collision layers: scene, player, and grabbable, and enforced that grabables and player layers could not interact. Additionally, we added in a raygun prefab and altered its properties so that it too could become interactable.
