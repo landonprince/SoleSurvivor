@@ -19,8 +19,8 @@
 - Attacks Animated and Deal Damage to Player
 - Enemy Health Affected by Ray Gun
 
-## 4. Ray Gun
-- Properly Sized and Interactable Ray Gun Model
+## 4. Gun
+- Properly Sized and Interactable Gun Model
 - SFX and Shooting Mechanics Implemented
 - Projectiles Deal Damage to Enemies
 - Shooting Controls Mapped to Controller
@@ -40,12 +40,23 @@
 
 ## Progress By Epic
 ## 1. Player Movement
+- ✚ Sprint Mechanic (Left Thumbstick)
+- ✚ Jetpack Mechanic (Right Thumbstick)
 
 ## 2. Scene Development
 
-## 3. Martian Enemies
 
-## 4. Ray Gun
+## 3. Martian Enemies
+- ✚ Navmesh improved to cover scene
+- ✚ Navagent Model tweaked to allow AI agents to climb sloped surfaces
+- ✚ Navagent parameters tweaked to prevent agent spin, and keep line of focus directed on player
+- ✚ Martian enemy attack animation added when in proximity of player
+- ✚ Martian enemy death animation added, occurs when a configurable collision force is detected on the enemy
+
+## 4. Gun
+- ✚ Gun prefab added with animations and sound
+- ✚ Shooting script added that generates and sends a bullet in the direction of the gun
+- ✚ Bullets can trigger enemy death animation
 
 ## 5. Defensive Tasks
 ...
