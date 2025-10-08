@@ -32,6 +32,11 @@
 # Sprint 2
 
 ## What Was Added?
+This sprint was oriented towards finalizing player movement controls, expanding and improving the environment, and setting up enemy interactions.
+1. **Movement**: Two new movement methods were introduced in this sprint. First, holding down the left joystick allows the player to sprint. We plan to add particle effects to this motion in the future, and potentially a limit, but this will be dependent upon how we feel about the gameplay mechanics down the line. Additionally, holding down the right joystick will allow a player to thrust upwards via their jetpack. This feature has sounds and a particle system attatched. We are still playing around with the speed/cooldown, however this is all adjustable via the inspector. 
+2. **Environment**: Given that our new movements allow for increased speed and distance of travel, we wanted to expand the playable map to accompany more enemies and players. We introduced a ring structure of mountains to prevent players from falling off the map, added in new space-themed prefabs, and enhanced the atmosphere with new SFX
+3. **Enemies & AI**: Our initial AI had some issues, which we have worked to improve in this sprint. One issue we had was that AI agents were floating across the map, so we re-baked the navmesh on the map and set the `Use Geometry` setting to physics, which helped to align the navmesh with the elevations of the actual ground. Additionally, we tweaked the agent settings by increasing height, max slope, and step-height to support movement upwards on angled surfaces. We also adjusted our AI script to ensure that agents continually faced the player. There is still more work to be done to further refine the AI aspect. We also added in attack and death animations to the enemies. Attacks are triggered when enemies are within a certain proximity of the player, and deaths occur when an agent is collided with by an object above a certain force threshold.
+4. **Gun**: This sprint also introduced our first weapon, a pistol that can be grabbed and fired using the trigger button of the hand currently holding the object. The gun has been set up to display an animation when fired, as well as shoot a projectile out. We are still working to improve the grab placement of the gun.
 
 ## Progress By Epic
 ## 1. Player Movement
@@ -39,7 +44,9 @@
 - ✚ Jetpack Mechanic (Right Thumbstick)
 
 ## 2. Scene Development
-
+- ✚ Expands playable map space for new movement controls
+- ✚ Environment SFX Added (Game Music, jetpack, etc)
+- ✚ Jetpack Particle System Added
 
 ## 3. Martian Enemies
 - ✚ Navmesh improved to cover scene
@@ -57,6 +64,7 @@
 ...
 
 ## Progress Video
+
 
 # Sprint 1
 
