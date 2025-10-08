@@ -25,12 +25,7 @@
 - Projectiles Deal Damage to Enemies
 - Shooting Controls Mapped to Controller
 
-## 5. Defensive Tasks
-- Multiple Tasks Created and Placed Around Map
-- Random Task Generation
-- Tasks Effect Enemy Spawn Rate
-
-## 6. Networking
+## 5. Networking
 - Join Page Created
 - Players Can Join a Server
 
@@ -58,10 +53,7 @@
 - ✚ Shooting script added that generates and sends a bullet in the direction of the gun
 - ✚ Bullets can trigger enemy death animation
 
-## 5. Defensive Tasks
-...
-
-## 6. Networking
+## 5. Networking
 ...
 
 ## Progress Video
@@ -95,10 +87,7 @@ This sprint was designed to get a few basic requirements underway so that we cou
 - ✚ Ray Gun Prefab Added
 - ✚ Prefab Made Interactable
 
-## 5. Defensive Tasks
-...
-
-## 6. Networking
+## 5. Networking
 ...
 
 ## Progress Video
