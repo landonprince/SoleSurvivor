@@ -67,6 +67,8 @@ This sprint was oriented towards finalizing player movement controls, expanding 
 
 ## Progress Video
 https://drive.google.com/file/d/1wVwT3teqShavH_SNcHPdWOesL8cijl31/view?usp=sharing
+## Build APK
+https://drive.google.com/file/d/1F1ON5CXfdKleUZUxAtMNkgZLpOwUHPD4/view?usp=sharing
 
 # Sprint 1
 
