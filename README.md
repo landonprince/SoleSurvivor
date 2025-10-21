@@ -29,6 +29,34 @@
 - Join Page Created
 - Players Can Join a Server
 
+# Sprint 3
+
+## What Was Added?
+...
+
+## Progress By Epic
+## 1. Player Movement
+...
+
+## 2. Scene Development
+...
+
+## 3. Martian Enemies
+...
+
+## 4. Gun
+...
+
+## 5. Networking
+...
+
+## Progress Video
+...
+## Build APK
+...
+
+
+
 # Sprint 2
 
 ## What Was Added?
