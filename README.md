@@ -62,9 +62,9 @@ This sprint was oriented towards setting up the general gameplay logic, improvin
 - ✚ Added gun & bullet networking
   
 ## Progress Video
-[...](https://drive.google.com/file/d/1xzsVCwhVBPrTrb2JKVdJYCSM2jhwh-vU/view?usp=sharing)
+[Video](https://drive.google.com/file/d/1xzsVCwhVBPrTrb2JKVdJYCSM2jhwh-vU/view?usp=sharing)
 ## Build APK
-[...](https://drive.google.com/file/d/1HCQyUzNWgOIXVnyfa7RXT4cpz7g4lycS/view?usp=sharing)
+[APK](https://drive.google.com/file/d/1HCQyUzNWgOIXVnyfa7RXT4cpz7g4lycS/view?usp=sharing)
 
 
 
