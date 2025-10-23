@@ -32,24 +32,35 @@
 # Sprint 3
 
 ## What Was Added?
-...
+This sprint was oriented towards setting up the general gameplay logic, improving movement and interactions, and starting networking.
+1. **Movement**: One longstanding issue we had was that gravity and movement affects caused held objects to lag behind the hand, creating a very poor user experience. We tried multiple different methods to fix, for instance using a unity event trigger to turn gravity on and off on the held object, but none of these worked. Ultimately, we had to create a new scene with base physics, and completely overhaul our original player prefab to reset any possible issues with the interaction and camera rig. We migrated all of our movement logic to the First Person Locomotor and increased the number of physics parameters to be able to fine tune the feel of the motion options (sprint and jetpack).
+2. **Environment**: Added in environment fog to increase the immersion of the martian atmosphere. Additionally added in randomly generated asteroids that will fall to the ground and trigger an explosion effect, in the next sprint we will add logic to cause damage to nearby players. Additionally, we added in a starting scene that will host the start game logic. 
+3. **Enemies**: Further refined the AI logic and Nav Agent mappings to make more error-resistant enemies. Additionally, added an EnemySpawner object which controls the main gameplay flow. Currently, there are 5 waves, each wave begins with a UI splashscreen that displays the wave number, and then a set number of enemies will spawn at an increasing rate at each wave. For now wave 1 has one enemy, wave 2 two, and so on. A wave is complete when all of the enemies are killed by players.
+4. **Player Health**: Players now take damage when attacked by martian enemies. An increasing red vignette will indicate current player health, and after all player health is gone, a revive splash screen will be displayed.
+5. **Networking**: Added in networking to the gun asset to ensure bullets and gun movement is seen for all players. 
 
 ## Progress By Epic
 ## 1. Player Movement
-...
-
+- ✚ Fixed object lag
+- ✚ Overhauled jetpack and sprint logic
+- ✚ Added player health and death UI
+  
 ## 2. Scene Development
-...
+- ✚ Added start scene
+- ✚ Added ambient environment fog
+- ✚ Added random asteroid impacts
+- ✚ Added wave UI splashscreens
 
 ## 3. Martian Enemies
-...
+- ✚ Added wave spawn logic
+- ✚ Further refined AI navigation
 
 ## 4. Gun
-...
+- ✚ Added networking
 
 ## 5. Networking
-...
-
+- ✚ Added gun & bullet networking
+  
 ## Progress Video
 ...
 ## Build APK
