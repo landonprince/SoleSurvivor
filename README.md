@@ -29,6 +29,39 @@
 - Join Page Created
 - Players Can Join a Server
 
+# Sprint 4
+
+## What Was Added?
+1. **Movement**: Physics were tweaked to create a smoother feel to player movement, including jetpack, walking, and sprint.
+2. **Environment**: Overhauled environment to create a more visually interesting atmosphere. Added new terrain with more complex sand dunes and a more realistic texture. Edited lighting configuration to dim the atmosphere and apply a reddish hue. Added in colored fog to create a darker more mysterious environment. 
+3. **Enemies**: Added in a new more reralistic enemy model with animations to match the environment improvements. Tweaked AI navigation and terrain navmesh. Improved damage detection to more accurately diminish player health when attacked by martian enemies 
+4. **Weapons**: Expanded the number of available weapons in game. Added in AR, MP5, Shotgun, and Rocket Launcher models all equipped with code to spawn and fire bullets. Most models now have hand poses that allow for a natrual lock onto the handle when grabbed, further refinements to come in sprint 5.
+
+
+## Progress By Epic
+## 1. Player Movement
+- ✚ Tweaked jetpack and sprint physics
+  
+## 2. Scene Development
+- ✚ Modified Start Scene
+- ✚ Added colored ambient environment fog
+- ✚ Added new sand terrain with dunes and valleys
+
+## 3. Martian Enemies
+- ✚ Added new martian model with animations
+- ✚ Refined AI navigation and Navmesh surface
+
+## 4. Gun
+- ✚ Added: AR, MP5, Shotgun, & Rocket Launcher models
+- ✚ Implemented firing and bullet spawning logic for each model.
+  
+## Progress Video
+[Video](https://drive.google.com/file/d/1gpJb3w7YjE2ujNXxBBe4JinIacngG6k8/view?usp=sharing)
+
+## Build APK
+[APK](https://drive.google.com/file/d/1ZMffTKipgJCnQBlwru4eV1TmKWMdebvW/view?usp=sharing)
+
+
 # Sprint 3
 
 ## What Was Added?
