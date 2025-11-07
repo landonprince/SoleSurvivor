@@ -53,7 +53,10 @@
 
 ## 4. Gun
 - ✚ Added: AR, MP5, Shotgun, & Rocket Launcher models
-- ✚ Implemented firing and bullet spawning logic for each model.
+- ✚ Implemented firing and bullet spawning logic for each model
+
+## 5. Networking
+- ✚ Bullet (45ACP Bullet Heads) networking added to pistols
   
 ## Progress Video
 [Video](https://drive.google.com/file/d/1gpJb3w7YjE2ujNXxBBe4JinIacngG6k8/view?usp=sharing)
